@@ -126,6 +126,34 @@ img { display: block; max-inline-size: 100%; }
 .work h3 { margin: 12px 0 4px; }
 .work a:hover h3 { text-decoration: underline; }
 .work p { color: var(--muted); }
+.case-card {
+  margin-block-start: 28px;
+  background: var(--panel);
+  padding: clamp(14px, 2.4vw, 28px);
+}
+.case-card a { display: block; text-decoration: none; }
+.case-card img { width: 100%; max-width: 100%; height: auto; }
+.case-badge {
+  display: inline-block;
+  margin-block: 14px 10px;
+  padding: 3px 10px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 700;
+}
+@media (min-width: 900px) {
+  .case-card {
+    display: grid;
+    grid-template-columns: minmax(260px, 460px) minmax(0, 1fr);
+    gap: clamp(16px, 3vw, 36px);
+    align-items: start;
+  }
+  .case-badge { margin-block-start: 0; }
+}
+.case-card h3 { margin-block-end: 8px; }
+.case-body > p:last-child { color: var(--muted); }
 .examples { display: grid; gap: 13px; margin-block-start: 30px; }
 .examples details { background: var(--panel); padding-inline: clamp(14px, 2.4vw, 32px); }
 details { padding-block: 5px; }
