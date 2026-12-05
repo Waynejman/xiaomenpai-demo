@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#171814"><meta name="description" content="一根香蕉從展台到餐桌的展覽。作品可旋轉、可剝皮，展期視熟度而定。"><title>香蕉，第一號｜從展台到餐桌</title><link rel="stylesheet" href="exhibit.css"></head>
+<body id="top"><a class="skip" href="#table">跳到餐桌</a><header><div class="wrap mast"><a class="wordmark" href="#top">香蕉檔案室</a><nav aria-label="展場導覽"><a href="#exhibit">展廳</a><a href="#table">餐桌</a><a href="#taste">品嚐</a></nav></div></header>
+<main>
+<section class="hero" aria-labelledby="title"><div class="wrap hero-layout"><div class="title-block"><p class="english" lang="en">Banana, No. 01</p><h1 id="title" tabindex="-1">香蕉，<br>第一號</h1><p class="intro">展期視熟度而定。<br>閉展後，請剝皮食用。</p><a class="entry" id="journey-trigger" href="#table">去剝香蕉</a></div>
+<div id="gallery-space" role="group" aria-label="展台上的香蕉"><span id="first-fruit"><img src="0.webp" srcset="0.webp 576w, closed-detail.webp 1728w" sizes="(max-width: 720px) 98vw, 112vw" alt="聚光下的一根黃香蕉，果皮帶斑，側身彎成弧形。" fetchpriority="high" width="576" height="432"><img class="gallery-peel" alt="展品保留上次剝開的進度" width="576" height="432"></span></div>
+<div class="gallery-caption"><span>展品登錄　B–001</span><button type="button" id="rotation-toggle" hidden>旋轉展品</button></div></div></section>
+<section id="exhibit" class="catalog" aria-labelledby="catalog-title"><div class="wrap catalog-layout"><div><p class="english">展籤</p><h2 id="catalog-title">請勿觸摸。<br><i>暫時。</i></h2><p>材質　香蕉、香蕉皮<br>保存期限　見果皮</p></div></div></section>
+<section id="table" class="table" aria-labelledby="table-title">
+<div class="wrap table-setting">
+<div class="table-ticket">
+  <div class="table-heading theatre-heading">
+    <p class="english">餐桌</p>
+    <h2 id="table-title" tabindex="-1">現在可以剝了。</h2>
+    <p>向右剝開，向左合回。</p>
+  </div>
+  <div class="controls" aria-label="剝皮控制">
+    <label for="peel-progress">剝皮進度 <output id="peel-value" for="peel-progress" aria-hidden="true">0%</output></label>
+    <button id="peel-play" type="button">播放剝皮</button>
+    <input type="range" min="0" max="100" value="0" id="peel-progress" aria-label="剝皮進度">
+  </div>
+  <div class="rotation-tools">
+    <details class="view-angle"><summary>觀看角度</summary><div><label for="peel-angle">旋轉角度</label><output id="angle-value" for="peel-angle" aria-hidden="true">162°</output><input type="range" min="0" max="359" value="162" id="peel-angle"></div></details>
+    <span class="rotation-hint">橫拖香蕉可旋轉</span>
+  </div>
+</div>
+<div class="slot" id="table-slot"><div id="peel-object" class="specimen" role="group" aria-label="立體香蕉，方向鍵可旋轉" tabindex="0"><canvas aria-hidden="true"></canvas><img id="still-poster" alt="" srcset="0.webp 576w, closed-detail.webp 1728w" sizes="(max-width: 720px) 98vw, 112vw" src="0.webp" hidden></div></div>
+<div class="tasting-label" data-state="closed"><span role="status" aria-atomic="true">展品狀況：未剝皮。</span><a href="#taste" hidden>前往品嚐筆記</a></div>
+<noscript><p>這是剝開後的樣子。開啟 JavaScript 可自行剝皮和旋轉。</p><img src="100.webp" alt="剝開的香蕉，三片果皮攤在桌上。"></noscript>
+</div></section>
+<section class="taste" id="taste" aria-labelledby="taste-title"><div class="wrap taste-layout"><figure><div class="photo"><img src="tasting.jpg" width="960" height="640" loading="lazy" alt="香蕉實物掃描，果皮上的褐斑與果蒂清楚可見"></div><figcaption>實物掃描局部／果皮斑點</figcaption></figure><div><p class="english">品嚐筆記</p><h2 id="taste-title">靠近果蒂，<br>聞一聞。</h2><p>還帶青時，果肉偏硬。熟了以後，剝開就聞得到果香，咬下去柔軟綿密。</p><p>熟成時，一部分澱粉會轉成糖。甜到什麼程度，得看手上這根。</p><p class="sources"><a href="https://postharvest.ucdavis.edu/ar/produce-facts-sheets/banana">UC Davis 熟成資料</a> · <a href="https://fae.moa.gov.tw/map/food_item.php?id=157&amp;type=AS05">農業部食農教育</a></p></div></div></section>
+<section class="nutrition" id="nutrition" aria-labelledby="nutrition-title"><div class="wrap nutrition-layout"><div><p class="english">可食部</p><h2 id="nutrition-title">去皮後，<br>每 100 公克。</h2><p>生香蕉果肉。數值因品種與樣本而異。</p></div><div><dl><div><dt>熱量</dt><dd>89 <small>kcal</small></dd></div><div><dt>碳水化合物</dt><dd>22.8 <small>g</small></dd></div><div><dt>鉀</dt><dd>358 <small>mg</small></dd></div><div><dt>膳食纖維</dt><dd>2.6 <small>g</small></dd></div><div><dt>維生素 B6</dt><dd>0.37 <small>mg</small></dd></div></dl><p class="sources"><a href="https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR27/reports/sr27fg09.pdf#page=146">USDA 生香蕉成分表</a></p></div></div></section>
+<section class="end"><div class="wrap"><div class="empty-shelf" aria-hidden="true"></div><p class="english">撤展記錄　B–001</p><h2>展台已空。</h2><p>展品的最後一站，是餐桌。</p><a href="#top" class="return" id="restart-exhibit" aria-describedby="restart-hint">重新觀展</a><p id="restart-hint">換回完整的香蕉，從展廳再看一次。</p><footer><span>香蕉，第一號</span><span>實物掃描及改作　<a href="https://sketchfab.com/3d-models/c4f9b194abca4db7b4cd0ec6270f9d60">zdenkoroman</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></footer></div></section></main><script type="module" src="journey.js"></script><script type="module" src="peel-3d.js"></script></body></html>

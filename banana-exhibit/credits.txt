@@ -1,0 +1,7 @@
+Banana 3D scan — zdenkoroman
+https://sketchfab.com/3d-models/c4f9b194abca4db7b4cd0ec6270f9d60
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Source asset files retrieved from EmbodiedSWE / CoSiGen robobench-assets, banana_3:
+https://huggingface.co/datasets/EmbodiedSWE/robobench-assets
+Modifications: reassembled the exterior, removed artificial cut faces, welded adjacent edges, standardized the scale, repacked the texel map, rendered a turntable, and sampled the scan profile and colour for a separately animated peel. Fruit flesh and inner peel are original illustrative modelling, not scan-derived.
