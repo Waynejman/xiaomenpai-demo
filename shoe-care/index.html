@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<link rel="icon" href="data:,">
+<meta name="description" content="小門牌虛構網站範例：選鞋面材質與鞋況，查看送洗前下一步。不收件、不預約、不上傳照片。">
+<title>慢走洗鞋室｜送洗快查</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4eee4;color:#2b231c;font:15px/1.5 -apple-system,"Noto Sans TC",sans-serif}
+main{max-width:420px;margin:0 auto;padding:12px 14px}
+header{display:flex;justify-content:space-between;align-items:end;border-bottom:2px solid #2b231c;padding-bottom:7px;margin-bottom:10px}
+h1{margin:0;font-size:20px}.s,.nt,ul{font-size:12.5px;color:#6c5f53}.s,.nt{margin:3px 0 0}
+.q,h2,.bd,.tg,.t{font-weight:700}.tg{font-size:11px;padding:2px 7px;border:1px solid #ded3c2;border-radius:99px;background:#fffdf8;color:#9b4a2b}
+.bx,.rs{border-radius:11px;padding:11px;margin-bottom:10px}.bx{background:#fffdf8;border:1px solid #ded3c2}
+.q,h2{font-size:13px;margin:0 0 6px}.g{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:9px}.g:last-child{margin:0}
+button{font:inherit;cursor:pointer;font-weight:600}.g button{border:1.5px solid #ded3c2;background:#faf5ec;color:inherit;border-radius:8px;padding:9px 4px;font-size:14px}
+.g button{min-height:44px}
+.g .on{background:#2b231c;color:#fff;border-color:#2b231c}.rs{border:1.5px dashed #ded3c2;background:#faf5ec}
+.ok{--k:#2d6744;background:#ebf4ee}.wn{--k:#8e5a13;background:#fbf3e3}.no{--k:#8b2e2a;background:#faeae9}
+.st{border:1.5px solid var(--k)}.st .bd{background:var(--k);color:#fff}
+.bd{display:inline-block;font-size:12px;padding:2px 7px;border-radius:5px;background:#0001;margin-bottom:4px}
+.t{margin:0 0 3px;font-size:15px}.p{margin:0;font-size:13px}.nx{margin-top:6px;padding-top:6px;border-top:1px solid #0002}
+[hidden]{display:none!important}.back{font-size:13px;color:#773a25;display:inline-flex;align-items:center;min-height:44px}button:focus-visible,a:focus-visible{outline:3px solid #155b8c;outline-offset:2px}
+.rt{min-height:44px;margin-top:3px;border:0;background:0;color:#9b4a2b;font-size:13px;padding:0;text-decoration:underline}
+ul{margin:0;padding-left:16px}li{margin:0 0 3px}li b{color:#2b231c}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><h1>慢走洗鞋室</h1><p class="s">送洗前快查：能不能洗、下一步做什麼</p></div>
+<span class="tg">虛構示範</span>
+</header>
+<div id="quiz" class="bx" hidden>
+<p class="q" id="m-label">1. 選鞋面材質</p>
+<div class="g" role="group" aria-labelledby="m-label"><button type="button" aria-pressed="false" data-m="c">帆布</button><button type="button" aria-pressed="false" data-m="s">麂皮</button><button type="button" aria-pressed="false" data-m="u">不確定</button></div>
+<p class="q" id="c-label">2. 選主要鞋況</p>
+<div class="g" role="group" aria-labelledby="c-label"><button type="button" aria-pressed="false" data-c="d">一般髒污</button><button type="button" aria-pressed="false" data-c="w">水痕</button><button type="button" aria-pressed="false" data-c="m" aria-label="疑似發霉或已發霉">發霉或疑似</button></div>
+</div>
+<noscript><div class="rs st wn">未啟用 JS，請直接看下方固定規則。</div></noscript>
+<div id="o" class="rs" role="status" aria-atomic="true" hidden>
+<span class="bd">點選開始</span>
+<p class="t">請選上方「材質」與「鞋況」</p>
+<p class="nt">虛構示範，不收件、不預約、不上傳照片。</p>
+</div>
+<button type="button" id="x" class="rt" hidden>重選</button>
+<div class="bx">
+<h2>送洗判斷規則</h2>
+<ul>
+<li id="rule-mold"><b>疑似發霉或發霉（優先）</b>：先別送件，交由店家評估，不保證接件。</li>
+<li><b>麂皮（即使僅水痕）</b>：不可直接送件，須先看「外側整鞋」與「污漬近照」再判定。</li>
+<li><b>不確定材質</b>：須先看同樣兩張照再判定。</li>
+<li><b>帆布＋一般髒污</b>：適用日常清潔，鬆開鞋帶、清空鞋內後即可準備送件。</li>
+<li><b>帆布＋水痕</b>：建議先看上述兩張照再送件。</li>
+</ul>
+<p class="nt">虛構店家示範，選擇不會儲存，不收件、不預約、不上傳照片。</p>
+</div>
+<a class="back" href="../portfolio/#works">← 回小門牌作品集</a>
+</main>
+<script>
+(()=>{
+let m="",c="";
+const get=id=>document.getElementById(id), o=get("o"), reset=get("x"), controls=[...document.querySelectorAll(".g button")];
+const photo="先拍外側整鞋、污漬近照，共兩張。";
+const rules={
+mold:["no","先別送件","下一步：交由店家評估","疑似發霉或發霉一律優先處理，不保證接件。"],
+suede:["wn","不可直接送件","下一步："+photo,"麂皮即使只有水痕，也須先讓店家看照再判定。"],
+unsure:["wn","材質不確定","下一步："+photo,"先讓店家看照辨識材質，再判斷能不能送件。"],
+ready:["ok","日常清潔","下一步：鬆開鞋帶、清空鞋內","帆布只有一般髒污，可以準備送件。"],
+review:["wn","先看照確認","下一步："+photo,"帆布有水痕，先請店家確認清潔方式再送件。"]
+};
+const show=()=>{
+  const rule=c==="m"?rules.mold:(!m||!c)?null:m==="s"?rules.suede:m==="u"?rules.unsure:c==="d"?rules.ready:rules.review;
+  o.className=rule?"rs st "+rule[0]:"rs";
+  o.querySelector(".bd").textContent=rule?rule[1]:(m||c?"還差一項":"點選開始");
+  o.querySelector(".t").textContent=rule?rule[2]:!m&&!c?"請選上方「材質」與「鞋況」":m?"請選「鞋況」":"請選「材質」";
+  o.querySelector(".nt").textContent=rule?rule[3]:"虛構示範，不收件、不預約、不上傳照片。";
+  reset.hidden=!m&&!c;
+};
+const select=()=>{
+  controls.forEach(b=>{
+    const on=b.dataset.m?b.dataset.m===m:b.dataset.c===c;
+    b.setAttribute("aria-pressed",String(on));
+    b.classList.toggle("on",on);
+  });
+  show();
+};
+controls.forEach(b=>b.addEventListener("click",()=>{
+  if(b.dataset.m) m=b.dataset.m; else c=b.dataset.c;
+  select();
+}));
+reset.addEventListener("click",()=>{
+  m=c="";
+  controls[0].focus();
+  select();
+});
+get("quiz").hidden=false;
+o.hidden=false;
+})();
+</script>
+</body>
+</html>
