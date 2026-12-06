@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <link rel="icon" href="data:,">
-<meta name="description" content="小門牌虛構網站範例：選鞋面材質與鞋況，查看送洗前下一步。不收件、不預約、不上傳照片。">
-<title>慢走洗鞋室｜送洗快查</title>
+<title>慢走洗鞋室｜小門牌店家官網示範</title>
+<meta name="description" content="慢走洗鞋室，從服務、鞋況快查到送洗準備。小門牌虛構店家展示。">
 <style>
+
 *{box-sizing:border-box}
 body{margin:0;background:#f4eee4;color:#2b231c;font:15px/1.5 -apple-system,"Noto Sans TC",sans-serif}
 main{max-width:420px;margin:0 auto;padding:12px 14px}
@@ -26,21 +27,52 @@ button{font:inherit;cursor:pointer;font-weight:600}.g button{border:1.5px solid 
 [hidden]{display:none!important}.back{font-size:13px;color:#773a25;display:inline-flex;align-items:center;min-height:44px}button:focus-visible,a:focus-visible{outline:3px solid #155b8c;outline-offset:2px}
 .rt{min-height:44px;margin-top:3px;border:0;background:0;color:#9b4a2b;font-size:13px;padding:0;text-decoration:underline}
 ul{margin:0;padding-left:16px}li{margin:0 0 3px}li b{color:#2b231c}
+
+:root{--ink:#27281f;--olive:#30392b;--paper:#f8f4e9;--rule:#d4c8b3;--terra:#743c2f;--serif:"Noto Serif TC","Songti TC","PMingLiU",serif}
+body{background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}
+main{max-width:none;padding:0}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}a{color:inherit}header{display:block;margin:0;padding:0;border-bottom:1px solid var(--rule)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:64px;flex-wrap:wrap}.brand{font:700 20px var(--serif);text-decoration:none}.brand i{font:700 11px system-ui;letter-spacing:.12em;display:block;font-style:normal}.bar nav{display:flex;flex-wrap:wrap;gap:0 14px}.bar nav a{font-size:14px;min-height:44px;display:inline-flex;align-items:center;text-decoration-thickness:1px;text-underline-offset:4px}
+.hero{display:grid;grid-template-columns:.94fr 1.06fr;align-items:center;gap:40px;padding:46px 0 42px}
+.kicker{font-size:.72rem;letter-spacing:.15em;font-weight:750;text-transform:uppercase;color:var(--terra);margin:0 0 9px}
+h1,h2,h3{line-height:1.25}h1,h2.section-title{font-family:var(--serif);font-weight:800}h1{font-size:clamp(2.55rem,6.3vw,5.35rem);letter-spacing:-.055em}.hero p.copy{max-width:26em;margin:18px 0 20px}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}.solid{display:inline-flex;align-items:center;background:var(--olive);color:#fff9ed;padding:10px 17px;min-height:44px;text-decoration:none;font-weight:700;border-radius:3px}.text-link{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+figure{margin:0;background:#d8b58c;color:#201f1a;border:1px solid #bba68c;border-radius:48% 47% 3px 3px / 9% 7% 3px 3px;overflow:hidden}
+figure svg{width:100%;height:auto;display:block}figcaption{padding:7px 14px;border-top:1px solid #29271f52;font-size:11px;letter-spacing:.11em;font-weight:700}
+.site-section{padding:36px 0;border-top:1px solid var(--rule);scroll-margin-top:14px}h2.section-title{font-size:clamp(1.8rem,4vw,3rem);margin:0 0 9px}.intro{margin:0 0 18px}.service-grid,.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.service,.step{background:#fffaf0;border:1px solid var(--rule);border-radius:4px;padding:17px;min-width:0}.service h3,.step h3{margin:5px 0 5px;font-size:1.12rem}.service p,.step p{font-size:.92rem;margin:0}.index{font-size:.72rem;font-weight:800;letter-spacing:.12em;color:var(--terra)}
+.check{background:#efe5d1}.check-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}.check .q,.check .bx h2{font-size:15px}.check .nt,.check ul{font-size:14px}.check .p,.check .rt,.check .bd{font-size:14px}.check .bx,.check .rs{padding:14px}.check .rs:focus-visible{outline:3px solid #155b8c}.check ul li{margin-bottom:6px}.check .jump{margin-top:6px}.contact-card{padding:19px;border:1px solid var(--rule);background:#fffaf0;max-width:710px}.contact-card p{margin:0 0 10px}.sample{padding:12px 14px;background:#f0e7d5;border-left:3px solid var(--terra);margin:13px 0 0;font-size:.94rem}
+.faq{margin-top:22px;max-width:710px}.faq h3{margin-top:0}.faq details{border-top:1px solid var(--rule);padding:10px 0}.faq summary{font-weight:650;cursor:pointer;min-height:44px;align-content:center}.faq p{margin:0 0 11px}footer{background:var(--olive);color:#fff9ed;padding:24px 0;font-size:.9rem}footer p{margin:3px 0}.skip{position:absolute;left:12px;top:-80px;background:white;padding:9px;z-index:5}.skip:focus{top:8px}:where(a,button,summary):focus-visible{outline:3px solid #155b8c;outline-offset:3px}
+@media (max-width:680px){.wrap{width:min(100% - 32px,520px)}.bar{padding:9px 0 3px}.bar nav{width:100%;gap:0 15px}.hero,.check-layout{grid-template-columns:1fr;gap:21px}.hero{padding:29px 0 28px}.hero p.copy{margin:12px 0}.site-section{padding:28px 0}.service-grid,.steps{grid-template-columns:1fr;gap:8px}.service,.step{padding:13px}.check .g{gap:5px}.check .g button{font-size:13px}.check .bx,.check .rs{padding:11px}}
 </style>
 </head>
 <body>
-<main>
-<header>
-<div><h1>慢走洗鞋室</h1><p class="s">送洗前快查：能不能洗、下一步做什麼</p></div>
-<span class="tg">虛構示範</span>
-</header>
-<div id="quiz" class="bx" hidden>
+<a class="skip" href="#main">跳到主要內容</a>
+<header id="top"><div class="wrap bar">
+<a class="brand" href="#top">慢走洗鞋室<i>SLOW WALK SHOE CARE</i></a>
+<nav aria-label="站內導覽"><a href="#services">洗鞋服務</a><a href="#quick">送洗快查</a><a href="#process">送洗流程</a><a href="#contact">聯絡示意</a></nav>
+</div></header>
+<main id="main">
+<section class="wrap hero" aria-labelledby="title">
+<div><p class="kicker">小門牌虛構店家示範 · 01 / 鞋履保養</p><h1 id="title">常穿的鞋，<br>值得再走一段。</h1><p class="copy">慢走洗鞋室是一間洗鞋保養工作室。帆布日常髒污、麂皮水痕，處理方式不同。到店前先看鞋況，知道要不要先拍照，也少跑一趟。</p><div class="ctas"><a class="solid" href="#quick">先查我的鞋況 ↓</a><a class="text-link" href="#services">看看洗鞋服務</a></div></div>
+<figure><svg viewBox="0 0 560 400" role="img" aria-labelledby="shoe-label" xmlns="http://www.w3.org/2000/svg"><title id="shoe-label">米色帆布鞋與綠色保養刷的原創線稿</title>
+<defs><pattern id="lines" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 0H22V22" fill="none" stroke="#fff6dc" stroke-opacity=".28"/></pattern></defs><path fill="#d8b58c" d="M0 0h560v400H0z"/><path fill="url(#lines)" d="M0 0h560v400H0z"/>
+<ellipse cx="269" cy="289" rx="215" ry="34" fill="#967451" opacity=".28"/><circle cx="324" cy="176" r="123" fill="#f0d7ad"/><g stroke="#292820" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+<path fill="#f7edd7" d="M77 237Q76 217 89 197l25-48q11-17 26-12l44 15q22 6 33-11l17-24q8-12 21-4l35 22q12 7 21 29l11 24q14 28 61 32l47 5q41 7 46 30l-11 17H88z"/>
+<path fill="#c98c70" d="M110 155q14-27 36-16l37 12q17 6 36-10l14-23q9-13 23-5l22 13-18 17q-19 22-45 29-21 7-53 1l-47-13z"/>
+<path fill="#d8c393" d="M99 179q25 3 50 9l8 56H76q-2-19 14-48z"/><path fill="#fbf1dc" d="M410 221q54 5 65 25 9 15-8 23l-77-4q-6-21 20-44z"/>
+<path fill="#fbecd0" d="M74 248q65 7 124 5l276 2v18q-5 19-34 22H105q-36-2-34-24z"/><path fill="none" d="M84 272q82 9 134 6h230M162 190l12 58m16-52q30 3 49-11m32-23 35 3m-30 12 37 4m-30 11 38 6m-30 9 39 6"/>
+<path fill="none" stroke-width="2" stroke-dasharray="2 7" d="M190 209q32 7 61-17M184 238q48 5 82-22M390 223q-22 13-22 27"/>
+<g transform="translate(359 319) rotate(-12)"><path fill="#8a593c" d="M0 21h96v20H0z"/><path stroke-width="2" d="M8 24v16m8-16v16m9-16v16m9-16v16m9-16v16m9-16v16m9-16v16m9-16v16m9-16v16m9-16v16"/><rect x="-6" y="5" width="110" height="20" rx="6" fill="#52624b"/></g></g>
+<path d="M51 68h39M51 76h23m411 35h25m-12-13v26" stroke="#51402f" stroke-width="2" fill="none"/><text x="51" y="105" fill="#392b20" font-family="monospace" font-size="13">CARE NOTES / 01</text></svg><figcaption>FIG. 01　洗鞋室手記 · 帆布日常保養</figcaption></figure>
+</section>
+<section class="site-section" id="services"><div class="wrap"><p class="kicker">01 / Services</p><h2 class="section-title">洗鞋服務</h2><p class="intro">先看鞋面跟髒污情況，再決定能不能接件。不把所有鞋子當成同一種材質處理。</p>
+<div class="service-grid"><article class="service"><span class="index">01 / 日常</span><h3>帆布日常清潔</h3><p>帆布鞋的一般髒污。送件前鬆開鞋帶、清空鞋內即可準備。</p></article><article class="service"><span class="index">02 / 先看照片</span><h3>麂皮與水痕評估</h3><p>麂皮或帆布有水痕，先準備外側整鞋及污漬近照，再確認處理方式。</p></article><article class="service"><span class="index">03 / 暫緩</span><h3>疑似發霉或材質不明</h3><p>疑似發霉先不要送件；單純不確定材質，則先讓店家看照辨識。</p></article></div></div></section>
+<section class="site-section check" id="quick"><div class="wrap check-layout"><div><p class="kicker">02 / Shoe check</p><h2 class="section-title">出門前，查一下。</h2><p class="intro">選鞋面和最主要的狀況，找出該準備送件、先拍照，還是暫緩。疑似發霉可直接選，不必先知道材質。</p><a class="text-link jump" href="#contact">看詢問範例 ↓</a></div><div><div id="quiz" class="bx" hidden>
 <p class="q" id="m-label">1. 選鞋面材質</p>
 <div class="g" role="group" aria-labelledby="m-label"><button type="button" aria-pressed="false" data-m="c">帆布</button><button type="button" aria-pressed="false" data-m="s">麂皮</button><button type="button" aria-pressed="false" data-m="u">不確定</button></div>
 <p class="q" id="c-label">2. 選主要鞋況</p>
 <div class="g" role="group" aria-labelledby="c-label"><button type="button" aria-pressed="false" data-c="d">一般髒污</button><button type="button" aria-pressed="false" data-c="w">水痕</button><button type="button" aria-pressed="false" data-c="m" aria-label="疑似發霉或已發霉">發霉或疑似</button></div>
 </div>
-<noscript><div class="rs st wn">未啟用 JS，請直接看下方固定規則。</div></noscript>
+<div id="fallback" class="rs st wn">無法使用快查時，請直接看下方固定規則。</div>
 <div id="o" class="rs" role="status" aria-atomic="true" hidden>
 <span class="bd">點選開始</span>
 <p class="t">請選上方「材質」與「鞋況」</p>
@@ -58,8 +90,12 @@ ul{margin:0;padding-left:16px}li{margin:0 0 3px}li b{color:#2b231c}
 </ul>
 <p class="nt">虛構店家示範，選擇不會儲存，不收件、不預約、不上傳照片。</p>
 </div>
-<a class="back" href="../portfolio/#works">← 回小門牌作品集</a>
+</div></div></section>
+<section class="site-section" id="process"><div class="wrap"><p class="kicker">03 / How it works</p><h2 class="section-title">從鞋櫃到交件</h2><div class="steps"><article class="step"><span class="index">STEP 01</span><h3>確認鞋況</h3><p>先做快查。需要看照的鞋，先準備外側整鞋及污漬近照。</p></article><article class="step"><span class="index">STEP 02</span><h3>確認範圍</h3><p>由店家評估能否受理，說明清潔範圍與費用後，再決定要不要送。</p></article><article class="step"><span class="index">STEP 03</span><h3>送件與取回</h3><p>確認可送件再前往；接件時確認取回方式，完工後核對鞋況。</p></article></div></div></section>
+<section class="site-section" id="contact"><div class="wrap"><p class="kicker">04 / Contact example</p><h2 class="section-title">詢問送洗</h2><div class="contact-card"><p><strong>這是虛構店家。</strong>此區只示範詢問入口，沒有真實 LINE、店址、預約或照片上傳功能。</p><p>真的要問洗鞋店時，可以先說材質、主要鞋況，以及想知道能不能直接送件。</p><blockquote class="sample">「你好，我有一雙麂皮鞋，鞋側有水痕。請問要先看外側整鞋和污漬近照，再決定能不能送件嗎？」</blockquote></div>
+<div class="faq"><h3>常見問題</h3><details><summary>這裡能看到實際價格或交期嗎？</summary><p>不能。這是示範網站，未提供真實價格或交期；實際須由承作店家看鞋況後確認。</p></details><details><summary>選錯了，會不會把資料送出去？</summary><p>不會。快查只在這一頁計算，不傳送、不儲存。點「重選」就可以重來。</p></details></div></div></section>
 </main>
+<footer><div class="wrap"><p><strong>慢走洗鞋室</strong>　小門牌虛構網站示範・非實際接案店家</p><a class="text-link" href="#top">↑ 回到頁首</a>　<a class="text-link" href="../portfolio/#works">回小門牌作品集</a></div></footer>
 <script>
 (()=>{
 let m="",c="";
@@ -98,6 +134,7 @@ reset.addEventListener("click",()=>{
   select();
 });
 get("quiz").hidden=false;
+get("fallback").hidden=true;
 o.hidden=false;
 })();
 </script>
