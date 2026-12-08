@@ -40,6 +40,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; }
 .frame { width: min(calc(100% - 2 * var(--gutter)), 1320px); margin-inline: auto; }
 .icon { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.45; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 
+.hero-shell { position: relative; }
 .header {
   position: absolute;
   z-index: 3;
@@ -439,6 +440,7 @@ dialog[open] { animation: detail-in .36s var(--ease); }
   </svg>
   <a class="skip" href="#main">跳至主要內容</a>
   <aside class="portfolio-note" aria-label="作品示範說明"><span>虛構品牌示範｜無真實訂單或付款</span><a href="../portfolio/#works">返回小門牌作品集</a></aside>
+  <div class="hero-shell">
     <header class="header frame">
       <a class="brand" href="#top" aria-label="靜嶼 AUVREN 首頁">
         <svg><use href="#mark"/></svg><span lang="en">AUVREN</span>
@@ -630,6 +632,7 @@ dialog[open] { animation: detail-in .36s var(--ease); }
       </div>
     </section>
   </main>
+  </div>
 
   <footer class="footer">
     <div class="frame">
