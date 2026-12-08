@@ -1,0 +1,40 @@
+/* Shared layout for the XiaoMenPai studio pages. Project demos have their own identity. */
+:root{--paper:#f5f2e9;--ink:#17291f;--deep:#13221a;--muted:#505d52;--line:#c7cbbd;--lime:#d5e98b;--gutter:clamp(22px,5.4vw,94px);--serif:"Noto Serif TC","Songti TC","PMingLiU","Noto Serif CJK TC",serif;--sans:-apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;color-scheme:light}
+body{color:var(--ink);background:var(--paper);font:16px/1.75 var(--sans)}
+.site-wrap,.page-content{box-sizing:border-box;width:100%;max-width:1730px;margin-inline:auto;padding-inline:var(--gutter)}
+.site-nav,.site-footer{background:var(--deep);color:#f9f6e8}
+.site-nav .site-row{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:10px 18px;border-bottom:1px solid #e5ead447}
+.site-brand{display:inline-flex;align-items:center;min-height:44px;gap:11px;white-space:nowrap;font-size:16px;font-weight:700;letter-spacing:.09em}
+.site-brand img{display:block;width:29px;height:29px;border-radius:5px}
+.site-nav a,.site-footer a{text-decoration:none;color:inherit}
+.site-nav a:focus-visible,.site-footer a:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+.site-nav nav{display:flex;flex-wrap:wrap;justify-content:flex-end;column-gap:clamp(17px,2.3vw,36px);font-size:14px}
+.site-nav nav a{display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+.site-nav nav a:hover,.site-nav [aria-current=page],.site-footer nav a:hover{color:var(--lime);text-decoration:underline;text-underline-offset:5px}
+.site-footer{padding-block:42px 18px}
+.site-footer .site-foot-top,.site-footer .site-foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px 20px}
+.site-foot-top{padding-bottom:21px}
+.site-footer .site-contact{display:inline-flex;align-items:center;gap:12px;min-height:44px;color:var(--lime);border-bottom:1px solid #aabe71;font-size:14px}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:0 20px;padding-bottom:10px;font-size:13px}
+.site-footer nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+.site-foot-bottom{border-top:1px solid #e2e9d54a;padding-top:10px;color:#d4ddc8;font-size:12px}
+.site-foot-bottom a{min-height:44px;display:inline-flex;align-items:center}
+.page-intro{background:#e6e7d7;border-bottom:1px solid var(--line);color:var(--ink)}
+.page-intro .site-wrap{position:relative;padding-block:clamp(49px,6.8vw,105px)}
+.page-intro .page-label{margin:0;color:var(--muted);font:500 12px/1.5 var(--mono);letter-spacing:.13em}
+.page-intro h1{margin:14px 0 16px;color:var(--ink);font:650 clamp(42px,6.1vw,89px)/1.14 var(--serif);letter-spacing:-.061em;text-wrap:balance}
+.page-intro .page-lede{margin:0;max-width:39em;color:var(--muted);font:clamp(16px,1.55vw,20px)/1.8 var(--sans)}
+.page-content{padding-block:clamp(30px,5vw,70px) clamp(47px,6.5vw,95px)}
+.page-content h2{font:650 clamp(28px,3.45vw,51px)/1.22 var(--serif);letter-spacing:-.04em}
+.page-content h3{font:650 clamp(22px,2.35vw,33px)/1.25 var(--serif);letter-spacing:-.025em}
+.page-content .case-card{align-items:start}
+.page-content .sheet,.page-content .price-layout>article,.page-content .case-card{padding-block:clamp(24px,3vw,46px)}
+.page-content .chapter:first-child{padding-top:6px}
+.page-content a{text-underline-offset:4px}
+.page-content :where(th,td,dd){overflow-wrap:anywhere}
+.page-intro .door{position:absolute;right:var(--gutter);bottom:0;height:91%;max-width:min(27vw,360px);display:grid;place-items:center;pointer-events:none}
+.page-intro .door svg{background:var(--deep);width:100%;max-height:76%;padding:10px 14px}
+@media (min-width:901px){.page-intro.has-door .page-lede{max-width:min(39em,61%)}}
+@media (max-width:900px){.page-intro .door{display:none}}
+@media (max-width:650px){.page-content .plan-list dt{flex-wrap:wrap;gap:0 10px}.page-content table{font-size:13px}}
+@media (max-width:570px){.site-nav .site-row{display:grid;justify-content:stretch;gap:0;padding-top:5px}.site-nav .site-brand{justify-self:start}.site-nav nav{justify-content:space-between;column-gap:7px;font-size:clamp(12px,3.5vw,14px)}.site-footer nav{column-gap:12px}}
