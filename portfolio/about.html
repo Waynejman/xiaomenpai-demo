@@ -14,13 +14,13 @@
 .wrap{max-width:1730px;margin-inline:auto;padding-inline:var(--gutter)}h1,h2,h3,p,figure,ol{margin:0}
 .mast{background:var(--deep);color:#f7f4e8}.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:80px;border-bottom:1px solid #e5ead447}.brand{display:inline-flex;gap:11px;align-items:center;white-space:nowrap;font-weight:680;letter-spacing:.09em;min-height:44px}.brand img{width:29px;height:29px;border-radius:5px}.nav-inner nav{display:flex;flex-wrap:wrap;justify-content:flex-end;column-gap:clamp(17px,2.3vw,36px);font-size:14px}.nav-inner nav a{display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}.nav-inner a[aria-current],.nav-inner nav a:hover{text-decoration:underline;text-underline-offset:.36em;color:var(--lime)}
 .hero{background:var(--deep);color:#f7f4e8}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:clamp(24px,6vw,100px);padding-block:clamp(48px,7.5vw,110px)}.eyebrow{color:#dce7ac;font-size:13px;letter-spacing:.14em}.hero h1{font:600 clamp(46px,7vw,105px)/1.13 var(--serif);letter-spacing:-.065em;margin-block:18px 25px}.hero p:last-child{max-width:25em;color:#e5e8d8;font-size:clamp(16px,1.6vw,20px)}
-.door{width:100%;max-width:465px;justify-self:end}.door svg{display:block;width:100%;height:auto}.light{animation:light-in 1.15s ease-out both;transform-origin:left center;transform-box:fill-box}@keyframes light-in{from{opacity:.24;transform:scaleX(.82)}to{opacity:1;transform:none}}
+.door{width:100%;max-width:465px;justify-self:end}
 .chapter{display:grid;grid-template-columns:.72fr 1fr;gap:clamp(22px,7vw,116px);padding-block:clamp(48px,7vw,98px);border-bottom:1px solid var(--line)}.chapter h2,.next h2{font:650 clamp(31px,4vw,57px)/1.2 var(--serif);letter-spacing:-.04em}.chapter p{max-width:38em}.chapter p+p{margin-top:14px;color:var(--muted)}.chapter .example{border-left:2px solid #75874f;padding-inline-start:18px;color:var(--ink)}.steps{padding-inline-start:1.6em;max-width:38em}.steps li{padding-inline-start:8px}.steps li+li{margin-top:18px}.steps li::marker{color:#45603d;font-weight:700}.steps strong{display:block}.steps span{color:var(--muted)}
 .next{background:#e6e7d7}.next .wrap{padding-block:clamp(46px,7vw,84px)}.next p{margin-top:16px;color:var(--muted)}.actions{display:flex;align-items:center;gap:9px 20px;flex-wrap:wrap;margin-top:22px}.button,.plain{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:650;font-size:14px}.button{padding:9px 16px;background:var(--deep);color:#f7f4e8}.button:hover{background:#35503b}.plain{text-decoration:underline;text-underline-offset:.3em}.plain:hover{color:#3d5b2b}
 footer{background:var(--deep);color:#f7f4e8;padding-block:28px}.footer-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 28px}.footer-links{display:flex;flex-wrap:wrap;gap:0 18px;font-size:13px}.footer-links a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:720px){.hero-grid,.chapter{grid-template-columns:1fr}.door{justify-self:start;max-width:320px}.hero-grid{gap:24px}.chapter{gap:16px}}
 @media(max-width:570px){.nav-inner{display:grid;justify-content:stretch;gap:0;padding-top:5px}.nav-inner .brand{justify-self:start}.nav-inner nav{justify-content:space-between;column-gap:7px}.nav-inner nav a{font-size:clamp(12px,3.5vw,14px)}}
-@media(prefers-reduced-motion:reduce){.light{animation:none}}
+
 </style>
 <link rel="stylesheet" href="assets/studio-layout.css">
 </head>
@@ -33,15 +33,7 @@ footer{background:var(--deep);color:#f7f4e8;padding-block:28px}.footer-inner{dis
 <main id="main" tabindex="-1">
 <section class="page-intro has-door"><div class="site-wrap">
 <p class="page-label">台灣獨立網站設計工作室</p><h1>關於小門牌</h1><p class="page-lede">你已經有值得被看見的東西。我們做的，是替它開一扇門，讓對的人找得到，也知道接下來怎麼走。</p>
-<figure class="door" aria-hidden="true"><svg viewBox="0 0 480 340" xmlns="http://www.w3.org/2000/svg">
-<defs><linearGradient id="glow" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#edf2b5"/><stop offset="1" stop-color="#a9bd68" stop-opacity=".12"/></linearGradient></defs>
-<path d="M25 295H465M68 31v264m359-264v264M68 45h359" fill="none" stroke="#d8e2c0" stroke-opacity=".26"/>
-<path d="M313 248 429 295H149l80-47Z" fill="url(#glow)" class="light"/>
-<path d="M148 248V63h167v185" fill="none" stroke="#a1ad8c" stroke-width="2"/>
-<path d="M151 247V67h158v181Z" fill="#b7c884"/>
-<path d="m151 67 114 19v145l-114 17Z" fill="#23392b" stroke="#7b8c70" stroke-width="2"/>
-<path d="M250 158v24" stroke="#e3e9bf" stroke-width="3"/>
-</svg></figure>
+<figure class="door"><img src="images/studio-door.jpg" alt="" width="960" height="720" decoding="async"></figure>
 </div></section>
 <div class="page-content">
 <section class="chapter" aria-labelledby="why"><h2 id="why">為什麼做網站？</h2><div><p>作品在社群、服務說明在精選動態，聯絡方式又放在另一個地方。當有人第一次認識你，他得自己把這些資訊拼起來。</p><p>我們想替這些內容找一個固定的入口，讓訪客看得懂你在做什麼，也能順手走到下一步。</p></div></section>

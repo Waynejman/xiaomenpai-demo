@@ -32,9 +32,9 @@ body{color:var(--ink);background:var(--paper);font:16px/1.75 var(--sans)}
 .page-content .chapter:first-child{padding-top:6px}
 .page-content a{text-underline-offset:4px}
 .page-content :where(th,td,dd){overflow-wrap:anywhere}
-.page-intro .door{position:absolute;right:var(--gutter);bottom:0;height:91%;max-width:min(27vw,360px);display:grid;place-items:center;pointer-events:none}
-.page-intro .door svg{background:var(--deep);width:100%;max-height:76%;padding:10px 14px}
+.page-intro .door{position:absolute;right:var(--gutter);top:50%;transform:translateY(-50%);width:min(27vw,340px);margin:0}
+.page-intro .door img{display:block;width:100%;height:auto}
 @media (min-width:901px){.page-intro.has-door .page-lede{max-width:min(39em,61%)}}
-@media (max-width:900px){.page-intro .door{display:none}}
+@media (max-width:900px){.page-intro .door{position:static;transform:none;width:min(100%,340px);margin-top:24px}}
 @media (max-width:650px){.page-content .plan-list dt{flex-wrap:wrap;gap:0 10px}.page-content table{font-size:13px}}
 @media (max-width:570px){.site-nav .site-row{display:grid;justify-content:stretch;gap:0;padding-top:5px}.site-nav .site-brand{justify-self:start}.site-nav nav{justify-content:space-between;column-gap:7px;font-size:clamp(12px,3.5vw,14px)}.site-footer nav{column-gap:12px}}
