@@ -22,6 +22,9 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .project .prism img{inset:0;width:100%;height:100%;object-position:50% 48%}.project .prism::after{display:none}
 .old-links{display:flex;flex-wrap:wrap;gap:0 20px;padding-bottom:12px;font-size:13px;color:#eef2dc}.old-links a{text-decoration:underline;text-underline-offset:4px;min-height:44px;display:flex;align-items:center}.old-links a:target{color:var(--lime);outline:1px solid var(--lime);outline-offset:3px}
+
+.nav-inner nav{flex-wrap:wrap;justify-content:flex-end;column-gap:clamp(17px,2.3vw,36px);row-gap:0}.nav-inner nav a{white-space:nowrap}.nav-inner nav a:hover,.nav-inner nav a:focus-visible{text-decoration:underline;text-underline-offset:.34em}
+@media(max-width:570px){.nav-inner{display:grid;gap:0;justify-content:stretch;padding-top:5px}.nav-inner>.brand{justify-self:start;min-height:44px}.nav-inner nav{justify-content:space-between;column-gap:7px}.nav-inner nav a{font-size:clamp(12px,3.5vw,14px);min-height:44px}}
 </style>
 <link rel="canonical" href="https://waynejman.github.io/xiaomenpai-demo/portfolio/">
 </head>
@@ -32,7 +35,7 @@
 <div class="hero-shade"></div>
 <div class="wrap"><div class="nav-inner">
 <a class="brand" href="#top"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMyZjRmM2EiLz48cGF0aCBkPSJNMjIgNDZWMjhhMTAgMTAgMCAwIDEgMjAgMHYxOHoiIGZpbGw9IiNmNmYwZTIiLz48Y2lyY2xlIGN4PSIzOCIgY3k9IjM2IiByPSIxLjkiIGZpbGw9IiMyZjRmM2EiLz48cmVjdCB4PSIxNyIgeT0iNDguNSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMuMiIgcng9IjEuNiIgZmlsbD0iI2Y2ZjBlMiIvPjwvc3ZnPgo=" alt="">小門牌</a>
-<nav aria-label="主選單"><a href="#work">作品集</a><a href="#studio">工作室</a></nav>
+<nav aria-label="主選單"><a href="#work">作品集</a><a href="#studio">工作室</a><a href="pricing.html">方案與價格</a><a href="service-records.html">服務紀錄</a><a href="services.html">服務資訊</a></nav>
 </div></div>
 <div class="wrap intro">
 <span class="micro reveal">Independent Web Studio</span>
