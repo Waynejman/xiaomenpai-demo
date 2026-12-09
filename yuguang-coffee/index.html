@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'none'; form-action 'none'; base-uri 'none'"><meta name="robots" content="noindex"><meta name="description" content="雨光咖啡是小門牌製作的虛構咖啡廳網站示範。"><title>雨光咖啡 YUGUANG｜北投午後的咖啡廳</title>
+<style>
+:root{--wine:#371421;--dark:#230c17;--berry:#73334a;--paper:#f5efe3;--jade:#dce7cf;--line:#43243246;--serif:"Noto Serif TC","Songti TC","Noto Serif CJK TC","PMingLiU",serif;--sans:system-ui,-apple-system,sans-serif}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--wine);font:16px/1.65 var(--sans)}a{color:inherit}button,input{font:inherit}::selection{background:#bdd3b3;color:#31101f}:focus-visible{outline:2px solid currentColor;outline-offset:4px}img{max-width:100%;display:block}
+.skip{position:absolute;top:10px;left:10px;z-index:10;background:var(--paper);color:var(--wine);padding:.6rem;transform:translateY(-160%)}.skip:focus{transform:none}.wrap{width:min(1320px,calc(100% - clamp(36px,9vw,144px)));margin:auto}.latin{font:600 10px/1.4 var(--sans);letter-spacing:.21em;text-transform:uppercase}.hero{background:var(--dark);color:var(--paper);position:relative;isolation:isolate;overflow:hidden;min-height:min(820px,100svh);display:grid;grid-template-rows:auto 1fr auto}.hero-shot,.hero::after{position:absolute;inset:0;z-index:-2}.hero-shot{width:100%;height:100%;object-fit:cover;object-position:center 53%;animation:photo 1800ms cubic-bezier(.2,.65,.22,1) both}.hero::after{content:"";z-index:-1;background:linear-gradient(90deg,#200b15df,#260c1999 37%,transparent 67%),linear-gradient(180deg,#220d18b5,transparent 24%,transparent 76%,#1c0916aa)}.top{display:flex;justify-content:space-between;align-items:center;min-height:83px;border-bottom:1px solid #f5efe364;gap:16px}.brand{text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}.mark{width:24px;height:24px;display:grid;place-content:center;border:1px solid currentColor;border-radius:50%;font:italic 15px Georgia}.brand b{font:700 16px var(--serif);letter-spacing:.12em}.nav{display:flex;gap:clamp(15px,4vw,50px);align-items:center}.nav a{text-decoration:none;font-size:13px;white-space:nowrap;padding:9px 0}.nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.lead{align-self:center;padding:56px 0 48px}.edition{display:flex;align-items:center;gap:13px;color:#e3edda}.edition::before{content:"";width:26px;height:1px;background:currentColor}.heading{font:500 clamp(4.2rem,9vw,9.4rem)/.99 var(--serif);letter-spacing:.035em;margin:24px 0;color:#fcf4e9}.heading span{display:block;animation:ink .85s cubic-bezier(.2,.66,.26,1) both}.heading span:nth-child(2){animation-delay:.12s}.intro{margin:0 0 26px;font-size:15px;letter-spacing:.08em;color:#fff2e4}.actions{display:flex;align-items:center;gap:22px}.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:37px;min-height:47px;padding:0 17px;background:var(--jade);color:#301723;text-decoration:none;font-size:13px;font-weight:700;transition:background .2s}.cta:hover{background:white}.cta span{transition:transform .2s}.cta:hover span{transform:translateY(3px)}.endline{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;border-top:1px solid #f5efe364;color:#fff1df}
+.menu{padding:clamp(67px,9vw,136px) 0}.headrow{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:end;margin-bottom:36px}.section-no{display:block;margin-bottom:12px;color:#77384f}.headrow h2,.visit h2{margin:0;font:500 clamp(2.7rem,6.2vw,6.4rem)/1.04 var(--serif);letter-spacing:.06em}.headrow p{margin:0 0 4px;max-width:29ch;color:#603b49}.menu-picker{position:relative}.menu-picker>input{position:absolute;width:1px;height:1px;opacity:0;inset-block-start:0}.tabs{display:flex;gap:8px;flex-wrap:wrap;border-block:1px solid var(--line);padding:10px 0}.tabs label{border:1px solid var(--line);cursor:pointer;padding:9px 16px;font-size:14px;min-height:42px}.tabs label:hover{background:#eadccf}.menu-panel{display:none;padding-top:10px}.menu-panel h3{font:700 13px var(--sans);letter-spacing:.16em;margin:16px 0 5px;color:#73334a}#coffee:checked~.tabs label[for=coffee],#others:checked~.tabs label[for=others],#sweets:checked~.tabs label[for=sweets]{background:var(--wine);color:var(--paper);border-color:var(--wine)}#coffee:focus-visible~.tabs label[for=coffee],#others:focus-visible~.tabs label[for=others],#sweets:focus-visible~.tabs label[for=sweets]{outline:2px solid var(--wine);outline-offset:3px}#coffee:checked~#coffee-menu,#others:checked~#others-menu,#sweets:checked~#sweets-menu{display:block;animation:ink .28s both}.item{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:start;border-bottom:1px solid var(--line);padding:16px 0}.item strong{display:block;font:700 clamp(1.05rem,2.1vw,1.55rem) var(--serif);margin-bottom:4px}.item small{display:block;font-size:13px;color:#603b49}.price{font:italic 21px Georgia,serif;white-space:nowrap}.price b{font:600 10px var(--sans);letter-spacing:.06em}
+.passage{background:var(--wine);color:#f8ecdf;position:relative;overflow:hidden;isolation:isolate}.passage .wrap{min-height:clamp(310px,46vw,530px);display:flex;align-items:center;padding:50px 0}.shadow{position:absolute;z-index:-1;inset:-20% -25% -50% 25%;background:repeating-linear-gradient(100deg,transparent 0 13%,#281019 13% 16%,transparent 16% 26%),linear-gradient(115deg,transparent 15%,#a07b7890 30%,#e0d5a3a0 48%,transparent 73%);transform:rotate(-13deg);opacity:.7}.passage p{font:500 clamp(2.6rem,6.6vw,6rem)/1.13 var(--serif);margin:.22em 0 0;letter-spacing:.08em;text-shadow:0 0 35px #2b0b16}.visit{padding:clamp(70px,10vw,150px) 0;background:var(--jade)}.visitgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.visit p{color:#503041}.visit dl{margin:0}.visit dl div{border-bottom:1px solid var(--line);padding:13px 0;display:grid;grid-template-columns:72px 1fr;gap:16px}.visit dl div:first-child{border-top:1px solid var(--line)}.visit dt{font-weight:700}.visit dd{margin:0}.visit .hint{font-size:13px;margin:18px 0 0}.footer{padding:24px 0;background:var(--dark);color:#faeee2}.footer .wrap{display:flex;gap:14px 28px;flex-wrap:wrap;justify-content:space-between;align-items:center}.footer span,.footer a{font-size:12px}
+@keyframes ink{from{opacity:0;transform:translateY(.48em)}to{opacity:1;transform:translateY(0)}}@keyframes photo{from{transform:scale(1.045)}to{transform:scale(1)}}
+@media(max-width:700px){.hero{min-height:max(660px,93svh)}.hero-shot{object-position:63% 55%}.hero::after{background:linear-gradient(180deg,#220d18bc,transparent 22%,#1d08115c 41%,#230b17e8 73%,#230b17 100%),linear-gradient(90deg,#240c1860,transparent 68%)}.top{min-height:66px}.brand b{font-size:14px}.nav a{font-size:12px}.lead{align-self:end;padding:225px 0 28px}.heading{font-size:clamp(3.8rem,13vw,5.7rem);margin:14px 0}.intro{font-size:13px;margin-bottom:18px}.endline{padding:13px 0}.endline .latin{font-size:9px}.headrow,.visitgrid{grid-template-columns:1fr;gap:15px}.headrow p{max-width:none}.visit dl{margin-top:8px}.passage .wrap{min-height:305px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.about{padding:clamp(64px,8vw,120px) 0;background:#e1e7d4;color:#2b2028}
+.about-head{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;margin-bottom:32px;align-items:end}
+.about-head h2{margin:10px 0 0;font:500 clamp(3rem,7vw,7.6rem)/1.05 var(--serif);letter-spacing:.045em}
+.about-head p{margin:0 0 4px;line-height:1.8;letter-spacing:.035em}
+.room-frame{margin:0}.room-image{aspect-ratio:2.05;position:relative;overflow:hidden;background:#3a2725;isolation:isolate}
+.room-image img{width:100%;height:100%;object-fit:cover;object-position:50% 52%}
+.room-image::after{content:"";position:absolute;inset:-5%;pointer-events:none;background:linear-gradient(112deg,transparent 25%,#ffe9b832 48%,transparent 66%);transform:translateX(-9%)}
+.room-frame figcaption{display:flex;justify-content:space-between;gap:16px;padding:12px 0;font-size:13px;border-bottom:1px solid var(--line)}
+.room-notes{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:26px 0 0}.room-notes strong{font-size:13px;letter-spacing:.1em}
+.room-notes p{margin:4px 0 0;color:#443741;font-size:15px}
+@keyframes west-light{from{transform:translateX(-34%)}to{transform:translateX(32%)}}
+@supports(animation-timeline:view()){.room-image::after{animation:west-light 1s linear both;animation-timeline:view();animation-range:entry 5% cover 80%}}
+@media(max-width:700px){.about-head{grid-template-columns:1fr;gap:14px;margin-bottom:22px}.room-image{aspect-ratio:1.22}.room-image img{object-position:58% 50%}.room-notes{gap:16px}.room-notes p{font-size:13px}.room-frame figcaption{font-size:12px}.nav{gap:12px}.brand b{letter-spacing:.02em}}
+
+/* Review polish: on narrow screens show the cup first, then let type sit on its own field. */
+main[tabindex="-1"]:focus:not(:focus-visible),section[tabindex="-1"]:focus:not(:focus-visible){outline:none}
+.tabs label{min-height:44px}
+.about,.menu,.visit{scroll-margin-top:0}
+@media(max-width:700px){
+.hero{min-height:0}
+.hero-shot{inset:56px 0 auto;height:auto;aspect-ratio:1.24;object-fit:cover;object-position:right 54%}
+.hero::after{background:linear-gradient(180deg,#230c17 0%,#230c1700 14%,#230c1700 37%,#230c1775 46%,#230c17 58%,#230c17 100%)}
+.top{position:relative;z-index:1;min-height:58px;border-color:#f5efe34a}
+.lead{align-self:end;padding:clamp(250px,77vw,500px) 0 32px}
+.heading{font-size:clamp(3.45rem,12vw,5.7rem);margin:13px 0 12px}
+.intro{letter-spacing:.04em}
+.endline{margin-top:0}
+}
+@media(max-width:360px){.nav{gap:10px}.nav a{font-size:11px}.brand{gap:7px}.mark{width:20px;height:20px}.brand b{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+html{scroll-behavior:auto}
+.heading span{animation-name:typeLift;animation-duration:.62s}
+@keyframes typeLift{from{opacity:.9;transform:translateY(.14em)}to{opacity:1;transform:translateY(0)}}
+/* Window & menu trial */
+.tabs {
+  position:relative;
+  --tab-short:60px;
+  --tab-long:74px;
+  --tab-gap:8px;
+  gap:var(--tab-gap);
+}
+.tabs label {text-align:center;padding-inline:0;width:var(--tab-short);border-color:transparent}
+.tabs label[for=others]{width:var(--tab-long)}
+#coffee:checked~.tabs label[for=coffee],
+#others:checked~.tabs label[for=others],
+#sweets:checked~.tabs label[for=sweets]{
+  background:#3714210b;color:var(--wine);border-color:transparent;font-weight:700;
+}
+.tabs::after {
+  content:"";
+  position:absolute;
+  pointer-events:none;
+  bottom:12px;
+  left:0;
+  height:2px;
+  width:var(--tab-short);
+  background:var(--berry);
+  transform-origin:left center;
+  transition:transform .24s cubic-bezier(.22,.72,.27,1),width .24s cubic-bezier(.22,.72,.27,1);
+}
+#others:checked~.tabs::after{transform:translateX(calc(var(--tab-short) + var(--tab-gap)));width:var(--tab-long)}
+#sweets:checked~.tabs::after{transform:translateX(calc(var(--tab-short) + var(--tab-long) + var(--tab-gap) + var(--tab-gap)))}
+#coffee:checked~#coffee-menu,#others:checked~#others-menu,#sweets:checked~#sweets-menu{animation:menu-paper .24s ease-out both}
+@keyframes menu-paper{from{opacity:.88;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){
+  @supports (animation-timeline: scroll()) and (animation-range: 0px 320px) {
+    .hero::before{
+      content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+      background:radial-gradient(ellipse 10% 7% at var(--cup-x,73%) var(--cup-y,42%),#ffe5aa47,transparent 93%);
+      mix-blend-mode:screen;
+      animation:cup-glint 1s linear both;
+      animation-timeline:scroll(root block);
+      animation-range:0px 320px;
+    }
+    @media(max-width:700px){
+      .hero::before{
+        inset:56px 0 auto;height:auto;aspect-ratio:1.24;
+        --cup-x:57%;--cup-y:39%;
+        background:radial-gradient(ellipse 18% 10% at var(--cup-x) var(--cup-y),#ffe5aa47,transparent 93%);
+      }
+    }
+  }
+}
+@keyframes cup-glint{0%{opacity:.22;transform:translate(-1.4%,1%)}48%{opacity:.9}100%{opacity:.07;transform:translate(3%,-1.8%)}}
+/* End trial *//* Rain mark */ .brand .rain-mark{display:block;flex:none;width:28px;height:28px;border:0;border-radius:0;color:#f5e7cf}.brand .rain-mark>path{fill:#e0e7cd}@media(max-width:360px){.brand .rain-mark{width:24px;height:24px}} /* End rain mark *//* Room trial */
+@media(min-width:850px){
+  .room-image{border:clamp(9px,1vw,17px) solid #332521;outline:1px solid #756453;outline-offset:3px;box-shadow:0 12px 32px -24px #35281985;aspect-ratio:2.10}
+  .room-image::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;box-shadow:inset 0 1px 0 #e5c4a368,inset 0 0 38px #22110d56; background:linear-gradient(118deg,#ffeedb14,transparent 20% 75%,#231a192b);}
+  .room-image::after{background:linear-gradient(110deg,transparent 23%,#ffe7b621 49%,transparent 67%);z-index:1;mix-blend-mode:screen}
+}
+@media(min-width:850px) and (prefers-reduced-motion:no-preference){
+  @supports(animation-timeline:view()){
+    .room-image{view-timeline-name:--room-window;view-timeline-axis:block}
+    .room-image img{transform-origin:54% 51%;animation:room-depth 1s linear both;animation-timeline:--room-window;animation-range:cover 0% cover 100%}
+    .room-image::after{animation-timeline:--room-window;animation-range:cover 10% cover 90%}
+  }
+}
+@keyframes room-depth{from{transform:scale(1.075) translateY(1.9%)}to{transform:scale(1.075) translateY(-1.9%)}}
+/* End room trial *//* Menu photo trial */
+.menu-photo-strip{margin:2px 0 34px}
+.menu-photo-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:10px 0 11px;font-size:13px;color:#603b49}
+.menu-photo-top a{text-underline-offset:4px;font-weight:650;color:var(--wine)}
+.menu-photo-strip img{width:100%;height:auto;aspect-ratio:2.43;object-fit:cover;object-position:center 58%;background:#5a382b}
+.menu-photo-strip figcaption{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line);font:650 clamp(.77rem,1.4vw,1rem)/1.5 var(--serif)}
+.menu-photo-strip figcaption span{padding:10px 7px 11px;text-align:center}
+.menu-photo-strip figcaption span+span{border-inline-start:1px solid var(--line)}
+#full-menu{scroll-margin-top:15px}
+@media(max-width:700px){.menu-photo-strip{margin-bottom:25px}.menu-photo-strip img{aspect-ratio:2720/1530}}
+/* End menu photo trial */.demo-note{background:var(--jade);color:#311b22;text-align:center;font-size:13px;line-height:1.4;padding:5px 15px;min-height:38px;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:1px 14px}.demo-note a{padding:5px 0;text-underline-offset:3px}.demo-note a:focus-visible{outline-offset:2px}</style></head>
+<body id="top"><a class="skip" href="#main">跳到內容</a>
+<aside class="demo-note" aria-label="作品示範"><span>小門牌虛構網站示範 · 不提供到店或訂位</span><a href="../portfolio/works.html">回小門牌作品集</a></aside><header class="hero" aria-label="雨光咖啡首頁">
+<img class="hero-shot" alt="柔和午後光線照在深紅桌面上的青瓷咖啡杯" fetchpriority="high" width="1536" height="1024" src="hero.jpg">
+<div class="top wrap"><a class="brand" href="#top" aria-label="雨光咖啡首頁"><svg class="mark rain-mark" width="28" height="28" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round"><path d="M8 27V18a16 16 0 0 1 32 0v5"/><path d="M8 27h26c0 8-4.7 13-13 13S8 35 8 27Z"/><path d="M34 27h3.2a4.3 4.3 0 0 1 0 8.6h-6M12 45h18"/></g><path d="M24 10c2.5 4.5 4.8 7.3 4.8 9.6a4.8 4.8 0 1 1-9.6 0c0-2.3 2.3-5.1 4.8-9.6Z" fill="currentColor"/></svg><b>雨光咖啡</b></a><nav class="nav" aria-label="主選單"><a href="#about">關於雨光</a><a href="#menu">看菜單</a><a href="#visit">來坐坐</a></nav></div>
+<div class="lead wrap"><div class="edition latin">YUGUANG COFFEE / TAIPEI</div><h1 class="heading"><span>午後，</span><span>留白。</span></h1><p class="intro">手沖咖啡、現烤甜點，還有一扇朝西的窗。</p><div class="actions"><a class="cta" href="#about">走進雨光 <span aria-hidden="true">↓</span></a></div></div>
+<div class="endline wrap"><span class="latin">01 / THE AFTERNOON EDITION</span><span class="latin">北投 · 台北</span></div>
+</header>
+<main id="main" tabindex="-1">
+<section id="about" tabindex="-1" class="about" aria-labelledby="about-title"><div class="wrap">
+<div class="about-head"><div><span class="latin">01 / THE ROOM</span><h2 id="about-title">走進雨光。</h2></div><p>不趕時間的下午，就坐窗邊。<br>想聊咖啡，吧台也留了位子。</p></div>
+<figure class="room-frame"><div class="room-image"><img src="room.jpg" width="1536" height="1024" loading="lazy" alt="咖啡館空間示意：窗邊木座位、帶酒紅色的吧台，以及斜照進店裡的午後日光"></div><figcaption><span>窗朝西，下午的光會一路走到吧台。</span><span class="latin">FIG. 01 / 店景示意</span></figcaption></figure>
+<div class="room-notes"><div><strong>01 / 窗邊</strong><p>一個人來也好。翻幾頁書，或看雨停了沒有。</p></div><div><strong>02 / 吧台</strong><p>想試手沖，可以先說你喜歡偏果酸還是偏醇厚，再選今天的豆子。</p></div></div>
+</div></section>
+<section id="menu" tabindex="-1" class="menu" aria-labelledby="menu-heading"><div class="wrap">
+<div class="headrow"><div><span class="section-no latin">02 / THE MENU</span><h2 id="menu-heading">今天喝什麼？</h2></div><p>想認識一支豆子，先喝手沖；今天只想找個熟悉的味道，就點一杯拿鐵。</p></div>
+<!-- Begin menu photos --><figure class="menu-photo-strip"><div class="menu-photo-top"><span>雨光選品 · AI 示意圖</span><a href="#full-menu">跳到完整菜單 ↓</a></div><img src="menu-1536.jpg" srcset="menu-768.jpg 768w, menu-1536.jpg 1536w" sizes="(max-width:700px) calc(100vw - 36px), (max-width:1500px) 91vw, 1320px" width="2720" height="1530" loading="lazy" alt="靠木窗的午後光照在青瓷杯、杯裡冰塊與一盤焦糖布丁上"><figcaption><span>今日手沖</span><span>黑糖冰拿鐵</span><span>焦香布丁</span></figcaption></figure><!-- End menu photos --><div id="full-menu" tabindex="-1" class="menu-picker" role="group" aria-label="菜單分類">
+<input type="radio" id="coffee" name="category" aria-label="咖啡" checked><input type="radio" id="others" name="category" aria-label="非咖啡"><input type="radio" id="sweets" name="category" aria-label="甜點">
+<div class="tabs"><label for="coffee">咖啡</label><label for="others">非咖啡</label><label for="sweets">甜點</label></div>
+<section class="menu-panel" id="coffee-menu"><h3>咖啡 / COFFEE</h3>
+<div class="item"><div><strong>今日手沖</strong><small>單一產區，依當日豆單供應</small></div><span class="price"><b>NT$</b> 160 起</span></div>
+<div class="item"><div><strong>燕麥拿鐵</strong><small>濃縮咖啡、燕麥奶｜冰／熱</small></div><span class="price"><b>NT$</b> 155</span></div>
+<div class="item"><div><strong>黑糖冰拿鐵</strong><small>杯底一匙黑糖，拌開後再喝</small></div><span class="price"><b>NT$</b> 160</span></div></section>
+<section class="menu-panel" id="others-menu"><h3>非咖啡 / OTHER DRINKS</h3><div class="item"><div><strong>焙茶歐蕾</strong><small>焙茶與鮮奶｜冰／熱</small></div><span class="price"><b>NT$</b> 155</span></div><div class="item"><div><strong>檸檬氣泡飲</strong><small>新鮮檸檬、氣泡水</small></div><span class="price"><b>NT$</b> 140</span></div></section>
+<section class="menu-panel" id="sweets-menu"><h3>甜點 / DESSERT</h3><div class="item"><div><strong>焦香布丁</strong><small>苦甜焦糖，搭一匙鮮奶油</small></div><span class="price"><b>NT$</b> 120</span></div><div class="item"><div><strong>檸檬磅蛋糕</strong><small>表面薄糖霜，帶一點檸檬皮香</small></div><span class="price"><b>NT$</b> 130</span></div></section>
+</div></div></section>
+
+<section id="visit" tabindex="-1" class="visit" aria-labelledby="visit-heading"><div class="wrap visitgrid"><div><span class="section-no latin">03 / COME ON IN</span><h2 id="visit-heading">來坐坐。</h2><p>先看一眼營業時間，再挑個不趕的下午。</p></div><div><dl><div><dt>區域</dt><dd>台北市北投區（示意）</dd></div><div><dt>時間</dt><dd>週三至週日 12:00–19:00（示意）</dd></div><div><dt>店休</dt><dd>週一、週二（示意）</dd></div></dl><p class="hint">雨光咖啡是小門牌的虛構網站作品。店景、菜單、價格與營業資訊為示意，不開放到店、訂位或購買。</p></div></div></section>
+</main>
+<footer class="footer"><div class="wrap"><span>雨光咖啡 YUGUANG COFFEE</span><span>小門牌 · 網站設計試作</span><a href="#top">回頁首 ↑</a></div></footer>
+</body></html>
