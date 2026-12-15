@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="theme-color" content="#13221a">
+  <title>網站諮詢｜小門牌</title>
+  <link rel="stylesheet" href="assets/studio-layout.css">
+  <link rel="stylesheet" href="assets/inquiry.css">
+  <script src="assets/inquiry.js" defer></script>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="site-wrap">
+      <div class="bar">
+        <a class="site-brand" href="./"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMyZjRmM2EiLz48cGF0aCBkPSJNMjIgNDZWMjhhMTAgMTAgMCAwIDEgMjAgMHYxOHoiIGZpbGw9IiNmNmYwZTIiLz48Y2lyY2xlIGN4PSIzOCIgY3k9IjM2IiByPSIxLjkiIGZpbGw9IiMyZjRmM2EiLz48cmVjdCB4PSIxNyIgeT0iNDguNSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMuMiIgcng9IjEuNiIgZmlsbD0iI2Y2ZjBlMiIvPjwvc3ZnPgo=" alt="" width="29" height="29">小門牌</a>
+        <a id="back" href="works.html">← 回作品集</a>
+      </div>
+    </div>
+  </header>
+  <main class="site-wrap">
+    <section class="intro">
+      <p>小門牌網站諮詢</p>
+      <h1>想做什麼樣<span>的網站？</span></h1>
+      <p id="context">跟小門牌聊聊你想做的網站。可以先說說你希望客人在網站上做什麼。</p>
+      <img id="cover" src="images/studio-door.jpg" alt="">
+    </section>
+    <section class="compose" aria-label="準備詢問訊息">
+      <div id="editor" hidden>
+        <fieldset>
+          <legend>選一句開場（選填）</legend>
+          <label><input type="radio" name="goal" value="想讓客人在線上挑款式。">讓客人自己挑商品</label>
+          <label><input type="radio" name="goal" value="想介紹品牌，讓客人先看看我們的作品。">介紹品牌和作品</label>
+          <label><input type="radio" name="goal" value="還不確定需要哪些功能，想先聊聊。">還沒想好，先聊聊</label>
+        </fieldset>
+        <button id="clear" type="button" disabled>清除選擇</button>
+        <label for="extra">再補一句（選填）</label>
+        <textarea id="extra" rows="2" autocomplete="off" spellcheck="false" placeholder="例如，讓客人選蛋糕口味。"></textarea>
+      </div>
+      <div class="preview">
+        <div class="line">
+          <h2>詢問草稿</h2>
+          <button id="copy" type="button" hidden>複製草稿</button>
+        </div>
+        <p id="draft" tabindex="0">你好，我想請小門牌幫忙做網站。請問適合哪種方案？</p>
+        <p id="status" role="status"></p>
+      </div>
+      <p class="help">先複製草稿，再到 LINE 貼上。只開啟 LINE，訊息由你送出。</p>
+      <a id="line" href="https://lin.ee/tbpUAi4" rel="noopener noreferrer" target="_blank">開啟小門牌 LINE <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+</body>
+</html>

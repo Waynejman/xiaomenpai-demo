@@ -1,0 +1,23 @@
+.project .ask-project, .work-list .ask-project, a.ask-project, footer a.studio-inquiry {
+  display: inline-flex;
+  align-items: center;
+  gap: .5em;
+  min-height: 44px;
+  max-width: 100%;
+  font: 600 15px/1.55 system-ui, sans-serif;
+  color: inherit;
+  letter-spacing: normal;
+  text-decoration: underline;
+  text-underline-offset: .28em;
+  text-decoration-thickness: 1px;
+}
+a.ask-project { margin-top: 10px; }
+.studio-inquiry-row { text-align: center; margin: 12px 12px 0; }
+a.ask-project:hover, footer a.studio-inquiry:hover { text-decoration-thickness: 2px; }
+a.ask-project:focus-visible, footer a.studio-inquiry:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+@media print {
+  footer a.studio-inquiry, .studio-inquiry-row { display: none; }
+}
