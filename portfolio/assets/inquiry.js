@@ -1,6 +1,7 @@
 'use strict';
 
 const projects = new Map([
+  ['poppo', 'Poppo 果味汽水'],
   ['candle-atelier', '燭形'],
   ['yuguang-coffee', '雨光咖啡'],
   ['auvren', '靜嶼 AUVREN'],
@@ -28,6 +29,7 @@ const projects = new Map([
   ['yujin', '餘燼'],
 ]);
 const covers = new Map([
+  ['poppo', 'images/poppo-cover.webp'],
   ['candle-atelier', 'images/candle-atelier-cover.jpg'],
   ['yuguang-coffee', '../yuguang-coffee/hero.jpg'],
   ['auvren', 'images/auvren-cover.jpg'],

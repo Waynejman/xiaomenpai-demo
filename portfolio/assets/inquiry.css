@@ -8,6 +8,10 @@ body, p, h1, h2 { margin: 0; }
   gap: 12px;
 }
 .bar { min-height: 76px; }
+.poppo-back, .poppo-draft { display: none; }
+.poppo-back:target { display: inline-block; padding-block: 10px; text-decoration: underline; text-underline-offset: 5px; }
+body:has(.poppo-back:target) :is(#back, #draft) { display: none; }
+body:has(.poppo-back:target) .poppo-draft { display: block; margin-top: 6px; font-size: 18px; user-select: text; -webkit-user-select: text; }
 #back { padding-block: 10px; text-decoration: underline; text-underline-offset: 5px; }
 main.site-wrap {
   max-width: 1430px;

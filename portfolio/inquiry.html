@@ -9,14 +9,19 @@
   <meta name="theme-color" content="#13221a">
   <title>網站諮詢｜小門牌</title>
   <link rel="stylesheet" href="assets/studio-layout.css">
-  <link rel="stylesheet" href="assets/inquiry.css">
-  <script src="assets/inquiry.js" defer></script>
+  <link rel="stylesheet" href="assets/inquiry.css?v=poppo">
+  <script src="assets/inquiry.js?v=poppo" defer></script>
 </head>
 <body>
   <header class="site-nav">
     <div class="site-wrap">
       <div class="bar">
         <a class="site-brand" href="./"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMyZjRmM2EiLz48cGF0aCBkPSJNMjIgNDZWMjhhMTAgMTAgMCAwIDEgMjAgMHYxOHoiIGZpbGw9IiNmNmYwZTIiLz48Y2lyY2xlIGN4PSIzOCIgY3k9IjM2IiByPSIxLjkiIGZpbGw9IiMyZjRmM2EiLz48cmVjdCB4PSIxNyIgeT0iNDguNSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMuMiIgcng9IjEuNiIgZmlsbD0iI2Y2ZjBlMiIvPjwvc3ZnPgo=" alt="" width="29" height="29">小門牌</a>
+        <noscript>
+          <a class="poppo-back" id="home/poppo" href="./#work">← 回首頁</a>
+          <a class="poppo-back" id="works/poppo" href="works.html">← 回作品集</a>
+          <a class="poppo-back" id="demo/poppo" href="../poppo/">← 回示範網站</a>
+        </noscript>
         <a id="back" href="works.html">← 回作品集</a>
       </div>
     </div>
@@ -45,6 +50,7 @@
           <h2>詢問草稿</h2>
           <button id="copy" type="button" hidden>複製草稿</button>
         </div>
+        <noscript><p class="poppo-draft" tabindex="0">我看了《Poppo 果味汽水》，想請小門牌做類似的網站。請問適合哪種方案？</p></noscript>
         <p id="draft" tabindex="0">你好，我想請小門牌幫忙做網站。請問適合哪種方案？</p>
         <p id="status" role="status"></p>
       </div>
