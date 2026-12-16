@@ -27,6 +27,7 @@ const projects = new Map([
   ['resale', '舊標櫃'],
   ['spa', '沐禾芳療室'],
   ['yujin', '餘燼'],
+  ['foldlight-studio', '折光製作所'],
 ]);
 const covers = new Map([
   ['poppo', 'images/poppo-cover.webp'],
@@ -36,6 +37,8 @@ const covers = new Map([
   ['foldline-studio', 'images/foldline-cover.jpg'],
   ['shoe-care', 'images/shoe-care-cover.jpg'],
   ['refraction-studio', 'images/refraction-cover.jpg'],
+  ['yujin', 'images/yujin-cover.webp'],
+  ['foldlight-studio', 'images/foldlight-cover.webp'],
 ]);
 const sources = new Map([
   ['home', ['首頁', './']],
